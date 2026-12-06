@@ -1,0 +1,21 @@
+
+{
+  "posts": [
+    {
+      "id": "first-school-update",
+      "title": "Welcome to School Updates",
+      "type": "text",
+      "content": "This is the first update published through the University Crest GitHub content system. All future school updates will appear here.",
+      "date": "2026-12-06",
+      "time": "7:30 PM"
+    },
+    {
+      "id": "second-school-update",
+      "title": "Sample University Poster",
+      "type": "image",
+      "image_url": "https://placehold.co/800x500/00864a/ffffff?text=UNI-CREST+POSTER",
+      "date": "2026-12-06",
+      "time": "7:35 PM"
+    }
+  ]
+}
