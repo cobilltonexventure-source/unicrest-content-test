@@ -19,3 +19,27 @@
     }
   ]
 }
+
+
+
+
+{
+  "posts": [
+    {
+      "id": "third-school-update",
+      "title": "Welcome to School Updates",
+      "type": "text",
+      "content": "This is the first update published through the University Crest GitHub content system. All future school updates will appear here.",
+      "date": "2026-12-06",
+      "time": "7:30 PM"
+    },
+    {
+      "id": "fourth-school-update",
+      "title": "VARSITY DATA HUB",
+      "type": "image",
+      "image_url": "https://raw.githubusercontent.com/cobilltonexventure-source/unicrest-content-test/main/media/data.jpg",
+      "date": "2026-12-06",
+      "time": "7:35 PM"
+    }
+  ]
+}
