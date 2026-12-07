@@ -154,11 +154,11 @@
     },
     {
       "id": "update-020",
-      "title": "Update 20",
-      "type": "text",
-      "content": "Your announcement goes here.",
-      "date": "2026-12-08",
-      "time": "11:00 AM"
+          "title": "VARSITY DATA HUB",
+      "type": "image",
+      "image_url": "https://raw.githubusercontent.com/cobilltonexventure-source/unicrest-content-test/main/media/data.jpg",
+      "date": "2026-12-07",
+      "time": "9:00 AM"
     }
   ]
 }
