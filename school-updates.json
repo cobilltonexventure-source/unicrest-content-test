@@ -2,11 +2,11 @@
   "posts": [
     {
       "id": "update-001",
-      "title": "Registration Announcement",
+      "title": "SATUK memo on TEFA bill.",
       "type": "image",
-      "image_url": "https://raw.githubusercontent.com/cobilltonexventure-source/unicrest-content-test/main/registration-poster.jpg",
-      "date": "2026-12-07",
-      "time": "8:00 AM"
+      "image_url": "https://raw.githubusercontent.com/cobilltonexventure-source/unicrest-content-test/main/media/tefa.jpg",
+      "date": "2026-12-08",
+      "time": "9:30 PM"
     },
     {
       "id": "update-002",
