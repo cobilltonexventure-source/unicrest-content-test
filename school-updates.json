@@ -145,43 +145,13 @@
       "time": "9:00 AM"
     },
     {
-      "id": "update-019",
-      "title": "THE NEW EDUCATION LAWS",
-      "type": "text",
-      "content": "President Ruto has signed *6 new education laws* into law today, Dec 9, 2026. Here's what each one promises:
-
-*1. Basic Education Act*
-- No tuition fees in any public school
-- Free, compulsory basic education for every child
-- More support for learners with disabilities
-
-*2. Tertiary Education, Placement and Funding Act*
-- Merges HELB, Universities Fund & TVET Fund into one
-- Loans and scholarships for every student placed in a public university, TVET, TTC or KMTC
-- Interest capped at 4%
-
-*3. Amendments to the KICD Act*
-- Faster, streamlined curriculum development
-- What is taught should keep pace with a changing world
-
-*4. Kenya National Education Assessments Act*
-- Tests what a child _can do_, not just what they can recall
-- Includes digital assessments
-
-*5. Pre-Service Education and In-Service Training in Basic Education Act*
-- Better-trained teachers, continuously developed
-- Through the new Teachers Training College and Kenya School of Education
-
-*6. Amendments to the KNQF Act*
-- More credible Kenyan qualifications
-- Trusted at home, recognised abroad
-
-In short: *Free basic education, cheaper loans, modern curriculum, skills-based exams, better teachers, and stronger certificates.*
-
-",
-      "date": "2026-12-09",
-      "time": "10:00 AM"
-    },
+  "id": "update-019",
+  "title": "THE NEW EDUCATION LAWS",
+  "type": "text",
+  "content": "President Ruto has signed *6 new education laws* into law today, Dec 9, 2026. Here's what each one promises:\n\n*1. Basic Education Act*\n- No tuition fees in any public school\n- Free, compulsory basic education for every child\n- More support for learners with disabilities\n\n*2. Tertiary Education, Placement and Funding Act*\n- Merges HELB, Universities Fund & TVET Fund into one\n- Loans and scholarships for every student placed in a public university, TVET, TTC or KMTC\n- Interest capped at 4%\n\n*3. Amendments to the KICD Act*\n- Faster, streamlined curriculum development\n- What is taught should keep pace with a changing world\n\n*4. Kenya National Education Assessments Act*\n- Tests what a child _can do_, not just what they can recall\n- Includes digital assessments\n\n*5. Pre-Service Education and In-Service Training in Basic Education Act*\n- Better-trained teachers, continuously developed\n- Through the new Teachers Training College and Kenya School of Education\n\n*6. Amendments to the KNQF Act*\n- More credible Kenyan qualifications\n- Trusted at home, recognised abroad\n\nIn short: *Free basic education, cheaper loans, modern curriculum, skills-based exams, better teachers, and stronger certificates.*",
+  "date": "2026-12-09",
+  "time": "10:00 AM"
+},
     {
       "id": "update-020",
           "title": "VARSITY DATA HUB",
